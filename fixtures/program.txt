@@ -1,0 +1,4 @@
+module shared { export let tray = 48 }
+module north { import shared.tray as sourceTray; export sourceTray as tray; fn local(tray) = tray + sourceTray }
+module south { import shared.tray; when late { let tray = 32; emit tray } when early { emit shared.tray } }
+module contract { reexport north.tray as legacyTray }

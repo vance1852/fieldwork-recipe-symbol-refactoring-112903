@@ -1,0 +1,68 @@
+{
+  "configurations": [
+    {
+      "station": "east",
+      "switch": "early"
+    },
+    {
+      "station": "west",
+      "switch": "late"
+    }
+  ],
+  "rename": {
+    "symbol": "shared.tray",
+    "to": "sourceTray",
+    "baseRev": 2
+  },
+  "documents": {
+    "shared": {
+      "revision": 2
+    },
+    "north": {
+      "revision": 3,
+      "unsaved": "fn local(tray) = tray + ("
+    },
+    "south": {
+      "revision": 2
+    },
+    "contract": {
+      "revision": 2
+    }
+  },
+  "installed": [
+    {
+      "station": "east",
+      "revision": 3,
+      "acceptedAliases": [
+        "sourceTray"
+      ],
+      "state": "confirmed"
+    },
+    {
+      "station": "west",
+      "revision": 3,
+      "acceptedAliases": [
+        "legacyTray"
+      ],
+      "state": "pending"
+    },
+    {
+      "station": "west",
+      "revision": 2,
+      "acceptedAliases": [
+        "legacyTray"
+      ],
+      "state": "confirmed"
+    }
+  ],
+  "attempts": [
+    {
+      "from": "shared.tray",
+      "name": "sourceTray"
+    },
+    {
+      "from": "shared.tray",
+      "name": "trayCount"
+    }
+  ]
+}
